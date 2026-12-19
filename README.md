@@ -1,6 +1,8 @@
 Support me for fixing all the bugs. I'm using AI Abliterated so it's cost money hehe
 - https://sociabuzz.com/akbyzd/tribe
 
+<img src="qris-support.jpeg" alt="QRIS Support" width="300" />
+
 # List Bug Seven Knights Offline
 Fixed Bugs 19 December 2026 
 - Bug Power Up Hero Mythical

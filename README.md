@@ -14,3 +14,5 @@ Fixed Bugs 19 December 2026
 - Bug Changing Equipment Weapons/Armor
 - Bug Unregistered Account Equipment
 - Bug Equipment Hero Locked (Jewel & Excl. Equipment)
+
+Link Game: https://www.mediafire.com/file/gsjzyx3a279rf13/Seven_Knights_Offline_%2528English%2529_19_December_2026.apk/file

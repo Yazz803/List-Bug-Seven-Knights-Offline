@@ -5,7 +5,7 @@ Support me for fixing all the bugs. I'm using AI Abliterated so it's cost money 
 
 ---
 
-Link Game: https://www.mediafire.com/file/gsjzyx3a279rf13/Seven_Knights_Offline_%2528English%2529_19_December_2026.apk/file
+Link Game: [https://www.mediafire.com/file/gsjzyx3a279rf13/Seven_Knights_Offline_%2528English%2529_19_December_2026.apk/file](https://www.mediafire.com/file/5pajadezi8gbkqk/Seven_Knights_Offline_%2528English%2529_22_December_2026.apk/file)
 
 ---
 
